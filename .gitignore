@@ -1,0 +1,9 @@
+/target/
+/fuzz/target/
+/fuzz/artifacts/
+/fuzz/corpus/
+*.log
+/perf/build/
+/perf/local-fixture/
+/perf/baseline/source/fuzz/target/
+/tools/perf/__pycache__/

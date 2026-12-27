@@ -1,0 +1,23 @@
+[package]
+name = "veilpath-fuzz"
+version = "0.0.0"
+publish = false
+edition = "2024"
+
+[package.metadata]
+cargo-fuzz = true
+
+[dependencies]
+libfuzzer-sys = "0.4"
+veilpath = { path = "..", default-features = false }
+bytes = "1"
+tokio-util = { version = "0.7", features = ["codec"] }
+
+[[bin]]
+name = "parsers"
+path = "fuzz_targets/parsers.rs"
+test = false
+doc = false
+bench = false
+
+[workspace]
